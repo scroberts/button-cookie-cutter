@@ -10,7 +10,7 @@ If you found this from a gift tag: Happy Holidays! The recipe is below, and the 
 
 **[Holiday Button Cookies](recipe/Holiday%20Button%20Cookies.md)** (also available as a [Word file](recipe/Holiday%20Button%20Cookies.docx))
 
-**Ingredients:** 1 cup butter · 1 scant cup (approx. 7/8 cup) icing sugar · 2 cups flour · 1 tsp vanilla extract
+**Ingredients:** 1 cup butter at room temperature · 1 scant cup (approx. 7/8 cup) icing sugar · 2 cups flour · 1 tsp vanilla extract
 
 1. Sift the flour and icing sugar together.
 2. Mix in the butter by hand.
