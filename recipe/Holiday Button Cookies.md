@@ -4,7 +4,7 @@ A simple shortbread that holds its shape well, so the button rim and holes stay 
 
 ## Ingredients
 
-- 1 cup butter
+- 1 cup butter at room temperature
 - 1 scant cup (approx. 7/8 cup) icing sugar
 - 2 cups flour
 - 1 tsp vanilla extract
