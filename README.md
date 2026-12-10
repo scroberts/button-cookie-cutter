@@ -60,9 +60,10 @@ The `tag/` folder has the printable gift tag with the QR code that points to thi
 
 - [`Gift Tags - Letter sheet.pdf`](tag/Gift%20Tags%20-%20Letter%20sheet.pdf): 30 tags (2" × 1") on a Letter page. Print at 100 % / Actual size and cut along the grey lines.
 - [`Gift Tag - single 2x1in.pdf`](tag/Gift%20Tag%20-%20single%202x1in.pdf): one tag.
+- [`Round Labels - Avery 94507.pdf`](tag/Round%20Labels%20-%20Avery%2094507.pdf): 20 round stickers (1-5/8") for Avery 94507 label sheets. Print at 100 % / Actual size. [`Round Labels - Avery 94507 alignment test.pdf`](tag/Round%20Labels%20-%20Avery%2094507%20alignment%20test.pdf) adds red label outlines; print it on plain paper and hold it against a label sheet to check alignment.
 - [`qr-code.svg`](tag/qr-code.svg) / [`qr-code.png`](tag/qr-code.png): the QR code on its own.
 
-![Gift tag](tag/gift-tag-preview.png)
+![Gift tag](tag/gift-tag-preview.png) ![Round label](tag/round-label-preview.png)
 
 ## Licence
 
